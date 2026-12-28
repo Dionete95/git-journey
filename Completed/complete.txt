@@ -1,0 +1,10 @@
+I Have completed the freeCodeCamps intro to GitHub course which has taught me the following
+...Installing git and GitHub
+...understanding both local and remote repositories
+...Creating a directory with mkdir and .txt files w/touch
+...basic cmds such as cd, ls, commit, git push/pull/fetch, 
+... three stages of git (working directory/staging/Commit)
+... adding and removing files or directories 
+...editing files inside directories 
+...updating changes from local to remote or remote to local repo's
+ 
